@@ -1,44 +1,33 @@
 <div align="center">
-  <h1>Arrafi Nur Hafiz</h1>
-  <p><strong>Full-Stack Developer · Information Systems Student</strong></p>
+  <a href="https://porto.rapydev.my.id/"><img src="./branding/orbital/orbital-hero.webp" width="100%" alt="Arrafi Nur Hafiz, full-stack developer. Web apps, APIs, and accessible interfaces. Open portfolio." /></a>
   <p>
-    <a href="https://porto.rapydev.my.id/">Portfolio</a>
+    <a href="https://porto.rapydev.my.id/"><strong>Portfolio</strong></a>
     &nbsp;·&nbsp;
     <a href="https://www.linkedin.com/in/arrafinurhafiz/">LinkedIn</a>
     &nbsp;·&nbsp;
     <a href="mailto:arrafinurhafiz@gmail.com">Email</a>
   </p>
-  <img src="./branding/matcha-cute-banner.svg" width="720" alt="Illustrated matcha-green developer workspace" />
 </div>
 
-I build web applications from interface to database. My projects cover accessible scheduling, wildfire-risk visualization, and food redistribution.
+## Selected work
 
-## Selected projects
+[![Read Aloud Planner — Accessible scheduling. View repository.](./branding/orbital/planner.webp)](https://github.com/ArrafiNurHafiz/Read-Aloud-Planner)
 
-### [Read Aloud Planner](https://github.com/ArrafiNurHafiz/Read-Aloud-Planner)
+A bilingual planner with voice input, read-aloud schedules, and keyboard navigation.  
+`TypeScript` · `Fastify` · `Web Speech API`
 
-An accessible daily planner that reads schedules aloud in English and Indonesian. It supports voice input, keyboard navigation, and offline use.
+[![FireChain AI — Wildfire risk mapping. View repository.](./branding/orbital/fire.webp)](https://github.com/ArrafiNurHafiz/FireChain-AI)
 
-**Stack** · TypeScript, Fastify, PostgreSQL, Web Speech API
+A dashboard that combines satellite hotspots and weather data to map peatland fire risk in Kalimantan.  
+`NASA FIRMS` · `Open-Meteo` · `Leaflet`
 
-### [FireChain AI](https://github.com/ArrafiNurHafiz/FireChain-AI)
+[![NutriShare — Surplus food distribution. View repository.](./branding/orbital/nutrishare.webp)](https://github.com/ArrafiNurHafiz/Nutri-Share)
 
-A hackathon project that maps peatland fire risk in Kalimantan using satellite hotspots and weather data. It records an audit trail on the Polygon Amoy testnet.
+A platform that connects food donors with verified recipients in Yogyakarta.  
+`React` · `FastAPI` · `PostgreSQL`
 
-**Highlights** · NASA FIRMS, Open-Meteo, Leaflet, Polygon Amoy
+[More repositories](https://github.com/ArrafiNurHafiz?tab=repositories) · [Hackathon projects](https://devpost.com/ArrafiNurHafiz)
 
-### [NutriShare](https://github.com/ArrafiNurHafiz/Nutri-Share)
+---
 
-A platform that connects surplus food donors with verified recipients in Yogyakarta. It uses Entropy–TOPSIS to rank eligible recipients for each donation.
-
-**Stack** · React, Tailwind CSS, Python, FastAPI, PostgreSQL
-
-[Browse public repositories](https://github.com/ArrafiNurHafiz?tab=repositories) · [Explore hackathon projects](https://devpost.com/ArrafiNurHafiz)
-
-## Technologies I work with
-
-- **Frontend** · TypeScript, React, Next.js, Tailwind CSS
-- **Backend** · Node.js, Fastify, Python, FastAPI, PHP, Laravel
-- **Data and tools** · PostgreSQL, MySQL, Git, Docker, Linux
-
-> I see building useful software as a form of *Amal Jariyah* — work that can keep benefiting others over time.
+I study Information Systems and build with TypeScript, React, Next.js, Python, PHP, and Laravel. I see useful software as a form of *Amal Jariyah* — something that can keep helping people over time.
