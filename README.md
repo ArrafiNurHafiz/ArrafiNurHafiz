@@ -28,6 +28,10 @@ A platform that connects food donors with verified recipients in Yogyakarta.
 
 [More repositories](https://github.com/ArrafiNurHafiz?tab=repositories) · [Hackathon projects](https://devpost.com/ArrafiNurHafiz)
 
+## Tech stack
+
+![Frontend: TypeScript, React, Next.js. Backend: Python, FastAPI, PHP, Laravel, Node.js. Data and tools: PostgreSQL, Docker, Git.](./branding/orbital/skills.webp)
+
 ---
 
-I study Information Systems and build with TypeScript, React, Next.js, Python, PHP, and Laravel. I see useful software as a form of *Amal Jariyah* — something that can keep helping people over time.
+I study Information Systems. I see useful software as a form of *Amal Jariyah* — something that can keep helping people over time.
